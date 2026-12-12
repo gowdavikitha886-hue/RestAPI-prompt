@@ -1,0 +1,22 @@
+{
+  "name": "user-management-api",
+  "version": "1.0.0",
+  "description": "A basic REST API for managing users with Express.js and a simple frontend dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "crud",
+    "user-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
