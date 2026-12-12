@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # User Management API (REST + Dashboard)
 
 A complete, beginner-friendly **User Management System** built with **Node.js** and **Express.js**.  
@@ -557,3 +558,7 @@ npm run dev # Start with Node watch mode (auto-restart on file changes, Node 18+
 ## License
 
 This project is licensed under the MIT License.
+=======
+# RestAPI-prompt
+Developed a REST API using Node.js and Express.js to perform CRUD operations (Create, Read, Update, Delete) for user management, with JSON handling and Postman testing.
+>>>>>>> 71256e89349e6df723a74fee8447e28f0ad85734
